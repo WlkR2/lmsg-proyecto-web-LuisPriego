@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Archivo Pixel | Inicio</title>
+
+    <meta name="author" content="Tu nombre">
+    <meta name="keywords" content="videojuegos, historia, catálogo, videojuegos clásicos">
+    <meta name="description" content="Archivo Pixel: un recorrido por la historia de los videojuegos.">
+    <meta name="application-name" content="Archivo Pixel">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Fuente externa de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- Cabecera común -->
+    <header class="cabecera">
+        <a class="logo" href="index.html">
+            <img src="img/favicon.svg" alt="Logo de Archivo Pixel">
+            <span>ARCHIVO PIXEL</span>
+        </a>
+
+        <p class="frase-cabecera">Un viaje por la historia de los videojuegos</p>
+    </header>
+
+    <!-- Navegación común -->
+    <nav class="menu-principal" aria-label="Navegación principal">
+        <ul id="menu-inicio">
+            <li><a class="actual" href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+
+            <li class="desplegable">
+                <a href="paginas/contenido.html"><i class="fa-solid fa-gamepad"></i> Catálogo</a>
+                <ul class="submenu" id="submenu-catalogo">
+                    <li><a href="paginas/contenido.html#clasicos">Clásicos</a></li>
+                    <li><a href="paginas/contenido.html#modernos">Modernos</a></li>
+                    <li><a href="paginas/contenido.html#actuales">Actuales</a></li>
+                </ul>
+            </li>
+
+            <li><a href="paginas/sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+            <li><a href="paginas/galeria.html"><i class="fa-solid fa-images"></i> Galería</a></li>
+            <li><a href="paginas/multimedia.html"><i class="fa-solid fa-photo-film"></i> Multimedia</a></li>
+            <li><a href="paginas/contacto.html"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+            <li><a href="paginas/registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="hero">
+            <div class="hero-texto">
+                <p class="etiqueta">BIENVENIDO A ARCHIVO PIXEL</p>
+                <h1>La historia de los videojuegos, nivel a nivel</h1>
+
+                <p>
+                    Desde las primeras máquinas recreativas hasta las grandes
+                    aventuras actuales, descubre cómo han evolucionado los
+                    videojuegos y cuáles han marcado cada época.
+                </p>
+
+                <a class="boton boton-principal" href="paginas/contenido.html">
+                    Explorar catálogo <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <figure class="hero-imagen">
+                <img src="img/portada-videojuegos.svg"
+                     alt="Ilustración de una consola y mandos de videojuegos">
+                <figcaption>Un recorrido por generaciones de videojuegos</figcaption>
+            </figure>
+        </section>
+
+        <section class="seccion">
+            <h2>Explora la web</h2>
+            <p class="introduccion">
+                Estas son algunas secciones para comenzar tu recorrido.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta tarjeta-destacada">
+                    <img src="img/pacman.svg" alt="Ilustración inspirada en los videojuegos arcade">
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">HISTORIA</span>
+                        <h3>El catálogo</h3>
+                        <p>
+                            Conoce videojuegos importantes de distintas décadas,
+                            sus fechas y sus características.
+                        </p>
+                        <a class="boton boton-principal" href="paginas/contenido.html">
+                            Ver catálogo
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="img/mario.svg" alt="Ilustración de un personaje de plataformas">
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">IMÁGENES</span>
+                        <h3>Galería</h3>
+                        <p>
+                            Una selección visual de personajes, consolas y
+                            mundos de videojuegos.
+                        </p>
+                        <a class="boton boton-secundario" href="paginas/galeria.html">
+                            Ver galería
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="img/zelda.svg" alt="Ilustración de una aventura fantástica">
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">RECURSOS</span>
+                        <h3>Multimedia</h3>
+                        <p>
+                            Vídeos, música y otros recursos relacionados con
+                            la cultura del videojuego.
+                        </p>
+                        <a class="boton boton-secundario" href="paginas/multimedia.html">
+                            Ver multimedia
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Ventana emergente estática exigida en la práctica -->
+        <aside class="ventana-emergente" aria-label="Aviso de bienvenida">
+            <span class="cerrar-ventana" aria-hidden="true">&times;</span>
+            <h2>¡Bienvenido!</h2>
+            <p>
+                Estás en Archivo Pixel. Prepárate para descubrir algunos de
+                los videojuegos más importantes de la historia.
+            </p>
+            <div class="acciones-ventana">
+                <a class="boton boton-principal" href="paginas/contenido.html">Empezar</a>
+                <a class="boton boton-secundario" href="paginas/sobre-mi.html">Conocer el proyecto</a>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Pie común -->
+    <footer class="pie">
+        <div class="pie-columna">
+            <h2>Archivo Pixel</h2>
+            <p>Un proyecto educativo sobre la historia de los videojuegos.</p>
+        </div>
+
+        <div class="pie-columna">
+            <h3>Enlaces</h3>
+            <ul id="enlaces-pie">
+                <li><a href="paginas/contenido.html">Catálogo</a></li>
+                <li><a href="paginas/galeria.html">Galería</a></li>
+                <li><a href="paginas/contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="pie-columna">
+            <h3>Redes y recursos</h3>
+            <p>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-youtube"></i> YouTube
+                </a>
+            </p>
+            <p>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </p>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Archivo Pixel. Proyecto de Lenguajes de Marcas.
+        </p>
+    </footer>
+</body>
+</html>

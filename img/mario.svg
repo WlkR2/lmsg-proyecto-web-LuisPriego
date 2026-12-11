@@ -1,0 +1,11 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+    <rect width="500" height="300" rx="20" fill="#263956"></rect>
+    <circle cx="250" cy="125" r="72" fill="#f2b58b"></circle>
+    <path d="M180 110 Q180 35 260 48 Q320 50 325 110 Z" fill="#e83c3c"></path>
+    <rect x="190" y="45" width="120" height="25" rx="10" fill="#e83c3c"></rect>
+    <circle cx="225" cy="125" r="9" fill="#172238"></circle>
+    <circle cx="275" cy="125" r="9" fill="#172238"></circle>
+    <path d="M225 165 Q250 185 280 165" fill="none" stroke="#172238" stroke-width="8" stroke-linecap="round"></path>
+    <text x="250" y="260" text-anchor="middle" fill="white" font-size="28" font-family="Arial">PLATAFORMAS</text>
+</svg>

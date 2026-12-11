@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+    <rect width="500" height="300" rx="20" fill="#172238"></rect>
+    <rect x="110" y="60" width="55" height="55" fill="#20c9a6"></rect>
+    <rect x="165" y="60" width="55" height="55" fill="#20c9a6"></rect>
+    <rect x="220" y="60" width="55" height="55" fill="#20c9a6"></rect>
+    <rect x="165" y="115" width="55" height="55" fill="#20c9a6"></rect>
+    <rect x="275" y="115" width="55" height="55" fill="#ffbd59"></rect>
+    <rect x="330" y="115" width="55" height="55" fill="#ffbd59"></rect>
+    <rect x="275" y="170" width="55" height="55" fill="#ffbd59"></rect>
+    <rect x="330" y="170" width="55" height="55" fill="#ffbd59"></rect>
+    <text x="250" y="270" text-anchor="middle" fill="white" font-size="25" font-family="Arial">TETRIS</text>
+</svg>

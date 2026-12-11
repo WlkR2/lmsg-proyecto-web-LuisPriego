@@ -1,0 +1,823 @@
+
+/* ==================================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+   ================================================== */
+
+:root {
+    --color-fondo: #101827;
+    --color-superficie: #1c2940;
+    --color-principal: #7c5cff;
+    --color-secundario: #20c9a6;
+    --color-acento: #ffbd59;
+    --color-texto: #f4f6fb;
+    --color-texto-suave: #b9c3d5;
+    --color-borde: #34445f;
+    --fuente-principal: "Nunito Sans", Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-fondo);
+    background-image:
+        radial-gradient(circle at 10% 10%, rgba(124, 92, 255, 0.18), transparent 35%),
+        linear-gradient(135deg, rgba(32, 201, 166, 0.06), transparent 55%);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ==================================================
+   2. CABECERA
+   ================================================== */
+
+.cabecera {
+    min-height: 110px;
+    padding: 20px 6%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #0b1220;
+    border-bottom: 2px solid var(--color-principal);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--color-texto);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+}
+
+.frase-cabecera {
+    color: var(--color-texto-suave);
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* ==================================================
+   3. MENÚ DE NAVEGACIÓN
+   ================================================== */
+
+.menu-principal {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #172238;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.menu-principal > ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    padding: 8px 3%;
+    list-style: none;
+}
+
+.menu-principal li {
+    position: relative;
+}
+
+.menu-principal a {
+    display: block;
+    padding: 12px 15px;
+    color: var(--color-texto);
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.menu-principal a:hover,
+.menu-principal a:focus,
+.menu-principal a.actual {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+.desplegable:hover .submenu,
+.desplegable:focus-within .submenu {
+    display: block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 110;
+    min-width: 190px;
+    padding: 8px;
+    list-style: none;
+    background-color: #172238;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ==================================================
+   4. TÍTULOS Y TEXTO
+   ================================================== */
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 800;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+h2 {
+    color: var(--color-secundario);
+    font-size: 2rem;
+    text-decoration-line: underline;
+    text-decoration-style: double;
+    text-decoration-color: var(--color-acento);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+
+h3 {
+    color: var(--color-acento);
+    font-size: 1.35rem;
+}
+
+p {
+    word-spacing: 2px;
+}
+
+a {
+    color: var(--color-secundario);
+}
+
+a:link {
+    text-decoration: none;
+}
+
+a:visited {
+    color: #b9a7ff;
+}
+
+a:hover {
+    color: var(--color-acento);
+    text-decoration: underline;
+}
+
+a:active {
+    color: white;
+}
+
+/* ==================================================
+   5. CONTENEDORES Y SECCIONES
+   ================================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    min-width: 320px;
+    margin: 35px auto;
+}
+
+.seccion {
+    margin: 55px 0;
+}
+
+.introduccion {
+    color: var(--color-texto-suave);
+    font-size: 1.1rem;
+}
+
+.etiqueta {
+    color: var(--color-secundario);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+/* ==================================================
+   6. PORTADA PRINCIPAL
+   ================================================== */
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 45px;
+    background: linear-gradient(120deg, #26395a, rgba(124, 92, 255, 0.25));
+    border: 1px solid var(--color-borde);
+    border-radius: 24px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.hero-texto {
+    flex: 1 1 320px;
+}
+
+.hero-texto p {
+    max-width: 600px;
+    color: var(--color-texto-suave);
+    font-size: 1.1rem;
+}
+
+.hero-imagen {
+    flex: 1 1 300px;
+    margin: 0;
+    text-align: center;
+}
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 18px;
+}
+
+figcaption {
+    margin-top: 8px;
+    color: var(--color-texto-suave);
+    font-size: 0.9rem;
+}
+
+/* ==================================================
+   7. TARJETAS
+   ================================================== */
+
+.tarjetas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 250px;
+    max-width: 360px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #263956, #18243a);
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-destacada {
+    flex-grow: 2;
+    background: linear-gradient(145deg, #40366e, #1d2b48);
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.4);
+}
+
+.tarjeta > img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #25334c;
+}
+
+.tarjeta-contenido {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+.tarjeta-contenido p {
+    flex-grow: 1;
+    color: var(--color-texto-suave);
+}
+
+/* ==================================================
+   8. BOTONES
+   ================================================== */
+
+.boton {
+    display: inline-block;
+    min-width: 145px;
+    margin: 8px 5px 8px 0;
+    padding: 11px 18px;
+    border: 2px solid var(--color-principal);
+    border-radius: 9px;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.boton-principal {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+.boton-secundario {
+    background-color: #e8eaff;
+    border-color: #e8eaff;
+    color: #26304b;
+}
+
+.boton:hover {
+    transform: scale(1.04);
+    text-decoration: none;
+}
+
+.boton-principal:hover {
+    background-color: #6240e8;
+    color: white;
+}
+
+.boton-secundario:hover {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+    color: #172238;
+}
+
+.boton:active {
+    transform: scale(0.97);
+}
+
+/* ==================================================
+   9. VENTANA EMERGENTE ESTÁTICA
+   ================================================== */
+
+.ventana-emergente {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 150;
+    width: 300px;
+    max-width: calc(100% - 30px);
+    padding: 25px;
+    background-color: white;
+    color: #172238;
+    border: 2px solid var(--color-principal);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.ventana-emergente h2 {
+    margin-top: 5px;
+    color: #6240e8;
+}
+
+.ventana-emergente p {
+    color: #34445f;
+}
+
+.cerrar-ventana {
+    position: absolute;
+    top: 5px;
+    right: 12px;
+    color: #172238;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.acciones-ventana {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* ==================================================
+   10. IMÁGENES Y EFECTOS
+   ================================================== */
+
+.marco-imagen {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.marco-imagen img {
+    display: block;
+    width: 100%;
+    transition: transform 0.4s;
+}
+
+.marco-imagen:hover img {
+    transform: scale(1.12);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Imagen flotante para texto */
+.imagen-flotante {
+    float: left;
+    width: 180px;
+    margin: 0 20px 12px 0;
+    border-radius: 12px;
+}
+
+.limpiar-flotado {
+    clear: both;
+}
+
+/* ==================================================
+   11. LISTAS
+   ================================================== */
+
+.lista-cuadrados {
+    list-style-type: square;
+}
+
+.lista-personalizada {
+    list-style-type: circle;
+}
+
+.lista-iconos li::marker {
+    color: var(--color-acento);
+    font-size: 1.3rem;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+/* ==================================================
+   12. TABLAS
+   ================================================== */
+
+.tabla-catalogo {
+    width: 100%;
+    margin: 25px 0;
+    border-collapse: collapse;
+    background-color: var(--color-superficie);
+    overflow: hidden;
+}
+
+.tabla-catalogo caption {
+    padding: 12px;
+    color: var(--color-acento);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.tabla-catalogo th,
+.tabla-catalogo td {
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    text-align: left;
+}
+
+.tabla-catalogo thead {
+    background-color: var(--color-principal);
+    color: white;
+}
+
+.tabla-catalogo tfoot {
+    background-color: #263956;
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+.tabla-catalogo tbody tr:nth-child(even) {
+    background-color: #26344c;
+}
+
+.tabla-catalogo tbody tr:hover {
+    background-color: rgba(32, 201, 166, 0.18);
+}
+
+/* ==================================================
+   13. FORMULARIOS
+   ================================================== */
+
+.formulario {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 28px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 16px;
+}
+
+fieldset {
+    margin-bottom: 22px;
+    padding: 20px;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+}
+
+legend {
+    padding: 0 10px;
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 17px;
+}
+
+.campo label {
+    font-weight: 700;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    background-color: #f4f6fb;
+    color: #172238;
+    border: 2px solid #aeb8ca;
+    border-radius: 7px;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(32, 201, 166, 0.4);
+    border-color: var(--color-secundario);
+}
+
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+    width: auto;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.grupo-opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: center;
+}
+
+.grupo-opciones label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* Formulario de registro a dos columnas */
+.formulario-dos-columnas {
+    display: grid;
+    grid-template-columns: minmax(130px, 1fr) 2fr;
+    gap: 14px 20px;
+    align-items: center;
+}
+
+.formulario-dos-columnas label {
+    font-weight: bold;
+}
+
+.formulario-dos-columnas input {
+    margin-bottom: 5px;
+}
+
+/* ==================================================
+   14. GALERÍA
+   ================================================== */
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.galeria figure {
+    flex: 1 1 220px;
+    max-width: 270px;
+    margin: 0;
+    padding: 12px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ==================================================
+   15. MULTIMEDIA
+   ================================================== */
+
+.recurso-multimedia {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: var(--color-superficie);
+    border-radius: 12px;
+}
+
+.recurso-multimedia iframe,
+.recurso-multimedia video {
+    width: 100%;
+    max-width: 700px;
+    min-height: 250px;
+    border: 0;
+    border-radius: 10px;
+}
+
+.recurso-multimedia audio {
+    width: 100%;
+}
+
+/* ==================================================
+   16. PIE DE PÁGINA
+   ================================================== */
+
+.pie {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 40px 6% 20px;
+    background-color: #090f1b;
+    border-top: 2px solid var(--color-principal);
+}
+
+.pie-columna {
+    flex: 1 1 200px;
+}
+
+.pie-columna h2,
+.pie-columna h3 {
+    color: var(--color-acento);
+}
+
+.pie-columna a {
+    color: var(--color-texto-suave);
+}
+
+.pie-columna a:hover {
+    color: var(--color-secundario);
+}
+
+#enlaces-pie {
+    list-style-type: square;
+}
+
+.copyright {
+    flex-basis: 100%;
+    padding-top: 15px;
+    color: var(--color-texto-suave);
+    border-top: 1px solid var(--color-borde);
+    text-align: center;
+}
+
+/* ==================================================
+   17. FONDOS Y CONTENEDORES AUXILIARES
+   ================================================== */
+
+.panel {
+    margin: 25px 0;
+    padding: 25px;
+    background: radial-gradient(circle at top left, #354b70, #1c2940 70%);
+    border-radius: 14px;
+}
+
+.aviso {
+    padding: 15px;
+    background-color: rgba(255, 189, 89, 0.12);
+    border-left: 5px solid var(--color-acento);
+}
+
+.contenedor-desplazable {
+    width: 100%;
+    height: 220px;
+    overflow: auto;
+    padding: 15px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+}
+
+/* ==================================================
+   18. DISEÑO RESPONSIVE PARA MÓVILES
+   ================================================== */
+
+@media (max-width: 700px) {
+    .cabecera {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .menu-principal {
+        position: relative;
+    }
+
+    .menu-principal > ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-principal a {
+        text-align: center;
+    }
+
+    .submenu {
+        position: static;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .tarjeta {
+        max-width: 100%;
+    }
+
+    .formulario-dos-columnas {
+        grid-template-columns: 1fr;
+    }
+
+    .ventana-emergente {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .tabla-contenedor {
+        overflow-x: auto;
+    }
+
+    .pie {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        font-size: 15px;
+    }
+
+    main {
+        width: 94%;
+        min-width: 0;
+    }
+
+    .hero {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .formulario {
+        padding: 15px;
+    }
+}
+
+body {
+    background-image:
+        radial-gradient(circle at 10% 10%, rgba(124, 92, 255, 0.18), transparent 35%),
+        linear-gradient(135deg, rgba(32, 201, 166, 0.06), transparent 55%),
+        url("../img/patron.svg");
+    background-repeat: no-repeat, no-repeat, repeat;
+    background-size: auto, auto, 80px 80px;
+}

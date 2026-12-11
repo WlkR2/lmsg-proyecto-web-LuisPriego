@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+    <rect width="500" height="300" rx="20" fill="#173c36"></rect>
+    <circle cx="250" cy="130" r="80" fill="#d9b45b"></circle>
+    <path d="M250 45 L275 110 L345 130 L275 150 L250 220 L225 150 L155 130 L225 110 Z" fill="#f5e8ad"></path>
+    <circle cx="250" cy="130" r="25" fill="#20c9a6"></circle>
+    <text x="250" y="270" text-anchor="middle" fill="white" font-size="25" font-family="Arial">AVENTURA</text>
+</svg>

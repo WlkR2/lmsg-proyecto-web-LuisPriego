@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+    <defs>
+        <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#172238"></stop>
+            <stop offset="1" stop-color="#6240e8"></stop>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="450" rx="25" fill="url(#fondo)"></rect>
+    <circle cx="120" cy="90" r="35" fill="#20c9a6"></circle>
+    <circle cx="690" cy="340" r="55" fill="#ffbd59"></circle>
+    <rect x="210" y="130" width="380" height="190" rx="45" fill="#f4f6fb"></rect>
+    <rect x="245" y="160" width="310" height="130" rx="25" fill="#263956"></rect>
+    <path d="M300 205v45M277 227h46" stroke="#20c9a6" stroke-width="14" stroke-linecap="round"></path>
+    <circle cx="490" cy="210" r="13" fill="#ffbd59"></circle>
+    <circle cx="525" cy="245" r="13" fill="#ff5c8a"></circle>
+    <text x="400" y="390" font-size="35" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold">ARCHIVO PIXEL</text>
+</svg>

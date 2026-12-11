@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+    <rect width="500" height="300" rx="20" fill="#101827"></rect>
+    <g fill="#20c9a6">
+        <rect x="100" y="75" width="40" height="20"></rect>
+        <rect x="80" y="95" width="80" height="30"></rect>
+        <rect x="65" y="125" width="25" height="20"></rect>
+        <rect x="150" y="125" width="25" height="20"></rect>
+        <rect x="100" y="145" width="40" height="15"></rect>
+    </g>
+    <g fill="#ffbd59">
+        <rect x="280" y="75" width="40" height="20"></rect>
+        <rect x="260" y="95" width="80" height="30"></rect>
+        <rect x="245" y="125" width="25" height="20"></rect>
+        <rect x="330" y="125" width="25" height="20"></rect>
+        <rect x="280" y="145" width="40" height="15"></rect>
+    </g>
+    <text x="250" y="245" text-anchor="middle" fill="white" font-size="25" font-family="Arial">SPACE INVADERS</text>
+</svg>
