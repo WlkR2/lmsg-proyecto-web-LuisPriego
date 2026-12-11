@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivo Pixel | Catálogo</title>
+    <meta name="author" content="Tu nombre">
+    <meta name="keywords" content="catálogo, videojuegos, historia, juegos">
+    <meta name="description" content="Catálogo de videojuegos de distintas generaciones.">
+    <meta name="application-name" content="Archivo Pixel">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <a class="logo" href="../index.html">
+            <img src="../img/favicon.svg" alt="Logo de Archivo Pixel">
+            <span>ARCHIVO PIXEL</span>
+        </a>
+        <p class="frase-cabecera">Un viaje por la historia de los videojuegos</p>
+    </header>
+
+    <nav class="menu-principal" aria-label="Navegación principal">
+        <ul id="menu-catalogo">
+            <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+            <li class="desplegable">
+                <a class="actual" href="contenido.html"><i class="fa-solid fa-gamepad"></i> Catálogo</a>
+                <ul class="submenu" id="submenu-catalogo">
+                    <li><a href="#clasicos">Clásicos</a></li>
+                    <li><a href="#modernos">Modernos</a></li>
+                    <li><a href="#actuales">Actuales</a></li>
+                </ul>
+            </li>
+            <li><a href="sobre-mi.html">Sobre mí</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="registro.html">Registro</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <header class="panel">
+            <h1>Catálogo de videojuegos</h1>
+            <p>
+                Este catálogo recoge algunos videojuegos que han marcado
+                distintas etapas de la historia del entretenimiento digital.
+            </p>
+        </header>
+
+        <nav class="aviso" aria-label="Índice del catálogo">
+            <strong>Ir a:</strong>
+            <a href="#clasicos">Clásicos</a> |
+            <a href="#modernos">Modernos</a> |
+            <a href="#actuales">Actuales</a> |
+            <a href="#tabla-juegos">Tabla comparativa</a>
+        </nav>
+
+        <section class="seccion" id="clasicos">
+            <h2>Videojuegos clásicos</h2>
+            <p class="introduccion">
+                Los primeros grandes éxitos de las máquinas recreativas y
+                las consolas domésticas.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta tarjeta-destacada">
+                    <div class="marco-imagen">
+                        <img src="../img/pacman.svg" alt="Ilustración de Pac-Man">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">ARCADE · 1980</span>
+                        <h3>Pac-Man</h3>
+                        <p>
+                            Videojuego de laberintos en el que el jugador
+                            controla a un personaje que debe comer puntos
+                            mientras evita a los fantasmas.
+                        </p>
+                        <a class="boton boton-principal"
+                           href="https://es.wikipedia.org/wiki/Pac-Man"
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/space-invaders.svg" alt="Ilustración de Space Invaders">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">ARCADE · 1978</span>
+                        <h3>Space Invaders</h3>
+                        <p>
+                            Juego de disparos en el que hay que defender la
+                            Tierra de oleadas de invasores alienígenas.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://es.wikipedia.org/wiki/Space_Invaders"
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/tetris.svg" alt="Ilustración de Tetris">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">PUZLE · 1984</span>
+                        <h3>Tetris</h3>
+                        <p>
+                            Videojuego de lógica en el que se encajan piezas
+                            geométricas para completar líneas.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://es.wikipedia.org/wiki/Tetris"
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/mario.svg" alt="Ilustración de Super Mario">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">PLATAFORMAS · 1985</span>
+                        <h3>Super Mario Bros.</h3>
+                        <p>
+                            Aventura de plataformas en la que Mario recorre
+                            diferentes mundos para rescatar a la princesa.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://es.wikipedia.org/wiki/Super_Mario_Bros."
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion" id="modernos">
+            <h2>Videojuegos modernos</h2>
+            <p class="introduccion">
+                Títulos que ampliaron las posibilidades técnicas y narrativas.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta tarjeta-destacada">
+                    <div class="marco-imagen">
+                        <img src="../img/zelda.svg" alt="Ilustración de una aventura fantástica">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">AVENTURA · 1998</span>
+                        <h3>The Legend of Zelda: Ocarina of Time</h3>
+                        <p>
+                            Aventura de acción que combina exploración,
+                            puzles y combates en un mundo fantástico.
+                        </p>
+                        <a class="boton boton-principal"
+                           href="https://es.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/sonic.svg" alt="Ilustración de Sonic">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">PLATAFORMAS · 1991</span>
+                        <h3>Sonic the Hedgehog</h3>
+                        <p>
+                            Juego de plataformas protagonizado por un erizo
+                            azul que destaca por su velocidad.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)"
+                           target="_blank" rel="noopener">
+                            Más información
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion" id="actuales">
+            <h2>Videojuegos actuales</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/minecraft.svg" alt="Ilustración de Minecraft">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">SANDBOX · 2011</span>
+                        <h3>Minecraft</h3>
+                        <p>
+                            Juego de construcción y supervivencia en un mundo
+                            generado mediante bloques.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://www.minecraft.net/"
+                           target="_blank" rel="noopener">
+                            Web oficial
+                        </a>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="marco-imagen">
+                        <img src="../img/zelda.svg" alt="Ilustración de The Legend of Zelda">
+                    </div>
+                    <div class="tarjeta-contenido">
+                        <span class="etiqueta">AVENTURA · 2017</span>
+                        <h3>The Legend of Zelda: Breath of the Wild</h3>
+                        <p>
+                            Aventura de mundo abierto que permite explorar
+                            libremente un extenso reino.
+                        </p>
+                        <a class="boton boton-secundario"
+                           href="https://www.nintendo.com/"
+                           target="_blank" rel="noopener">
+                            Web de Nintendo
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion" id="tabla-juegos">
+            <h2>Tabla comparativa</h2>
+
+            <div class="tabla-contenedor">
+                <table class="tabla-catalogo">
+                    <caption>Selección de videojuegos del catálogo</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Videojuego</th>
+                            <th scope="col">Año</th>
+                            <th scope="col">Género</th>
+                            <th scope="col">Plataforma de origen</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">Space Invaders</th>
+                            <td>1978</td>
+                            <td>Disparos</td>
+                            <td>Arcade</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pac-Man</th>
+                            <td>1980</td>
+                            <td>Laberintos</td>
+                            <td>Arcade</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Tetris</th>
+                            <td>1984</td>
+                            <td>Puzle</td>
+                            <td>Electronika 60</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Super Mario Bros.</th>
+                            <td>1985</td>
+                            <td>Plataformas</td>
+                            <td>NES</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sonic the Hedgehog</th>
+                            <td>1991</td>
+                            <td>Plataformas</td>
+                            <td>Mega Drive</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Minecraft</th>
+                            <td>2011</td>
+                            <td>Sandbox</td>
+                            <td>PC</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <th scope="row">Total de juegos</th>
+                            <td colspan="3">6 títulos incluidos en esta tabla de muestra</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <aside class="aviso">
+            <strong>Nota:</strong> este es un catálogo de muestra para la
+            primera versión de la práctica. Se ampliará con más títulos
+            durante el desarrollo del proyecto.
+        </aside>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columna">
+            <h2>Archivo Pixel</h2>
+            <p>Un proyecto educativo sobre videojuegos.</p>
+        </div>
+        <div class="pie-columna">
+            <h3>Enlaces</h3>
+            <ul id="enlaces-pie">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="pie-columna">
+            <h3>Recursos</h3>
+            <p><a href="https://www.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a></p>
+        </div>
+        <p class="copyright">&copy; 2026 Archivo Pixel. Proyecto de Lenguajes de Marcas.</p>
+    </footer>
+</body>
+</html>
