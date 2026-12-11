@@ -1,0 +1,71 @@
+
+# Archivo Pixel
+
+**Autor:** Luis Priego Ballesteros
+**Curso:** DAM1 / DAW1  
+**Asignatura:** Lenguajes de Marcas
+
+## Tema de la web
+
+Archivo Pixel es una página web dedicada a la historia de los videojuegos. El proyecto recoge videojuegos de diferentes épocas, sus características, imágenes y recursos multimedia.
+
+## Estructura del proyecto
+
+- `index.html`: página principal.
+- `paginas/`: páginas secundarias.
+- `css/estilos.css`: hoja de estilos externa.
+- `img/`: imágenes e iconos.
+- `media/`: archivos de audio y vídeo.
+
+## Tecnologías web
+
+### HTML
+
+HTML es un lenguaje de marcas utilizado para estructurar el contenido de las páginas web. Permite organizar textos, imágenes, enlaces, tablas, formularios y otros elementos.
+
+### CSS
+
+CSS es un lenguaje de hojas de estilo que permite controlar la presentación de los documentos HTML. Se utiliza para definir colores, tamaños, tipografías, márgenes y distribución de los elementos.
+
+### W3C y estándares
+
+El W3C es una organización que desarrolla estándares para la Web. Estos estándares ayudan a que las páginas funcionen correctamente en distintos navegadores y dispositivos.
+
+### Versiones de HTML
+
+HTML 4 fue una versión anterior del lenguaje. XHTML aplicó reglas de sintaxis más estrictas relacionadas con XML. HTML5 incorporó etiquetas semánticas y elementos multimedia, entre otras mejoras.
+
+### Ventajas de las hojas de estilo
+
+1. Separan el contenido de la presentación.
+2. Permiten reutilizar los mismos estilos en varias páginas.
+3. Facilitan el mantenimiento y los cambios de diseño.
+
+## Herramientas utilizadas
+
+- Visual Studio Code: editor de código.
+- Live Server: visualización local de la web.
+- Chrome o Firefox: pruebas y herramientas de desarrollo.
+- Git: control de versiones.
+- GitHub: alojamiento del repositorio.
+- Fork: gestión gráfica de Git.
+
+## Recursos externos
+
+- Google Fonts: https://fonts.google.com/
+- Font Awesome: https://fontawesome.com/
+- Wikimedia Commons: https://commons.wikimedia.org/
+- MDN HTML: https://developer.mozilla.org/es/docs/Web/HTML
+- MDN CSS: https://developer.mozilla.org/es/docs/Web/CSS
+- Validador HTML: https://validator.w3.org/
+- Validador CSS: https://jigsaw.w3.org/css-validator/
+
+## Validación
+
+Las páginas HTML deben validarse con el validador del W3C y la hoja CSS con el validador CSS.
+
+Se guardarán las capturas de los resultados en `docs/validacion/`.
+
+## Versión
+
+Tema 2: HTML y CSS.

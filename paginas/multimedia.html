@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivo Pixel | Multimedia</title>
+    <meta name="author" content="Tu nombre">
+    <meta name="keywords" content="videojuegos, vídeo, audio, multimedia">
+    <meta name="description" content="Recursos multimedia relacionados con videojuegos.">
+    <meta name="application-name" content="Archivo Pixel">
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header class="cabecera">
+        <a class="logo" href="../index.html">
+            <img src="../img/favicon.svg" alt="Logo de Archivo Pixel">
+            <span>ARCHIVO PIXEL</span>
+        </a>
+        <p class="frase-cabecera">Un viaje por la historia de los videojuegos</p>
+    </header>
+
+    <nav class="menu-principal" aria-label="Navegación principal">
+        <ul id="menu-multimedia">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="contenido.html">Catálogo</a></li>
+            <li><a href="sobre-mi.html">Sobre mí</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a class="actual" href="multimedia.html">Multimedia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="registro.html">Registro</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <header class="panel">
+            <h1>Zona multimedia</h1>
+            <p>Vídeos, música, mapas y recursos audiovisuales del mundo del videojuego.</p>
+        </header>
+
+        <section class="recurso-multimedia">
+            <h2>1. Vídeo local</h2>
+            <p>Este reproductor utiliza un archivo guardado en la carpeta media.</p>
+            <video controls poster="../img/portada-videojuegos.svg">
+                <source src="../media/video-juegos.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este vídeo.
+            </video>
+            <p class="aviso">
+                Añade un archivo propio llamado <strong>video-juegos.mp4</strong>
+                dentro de la carpeta media.
+            </p>
+        </section>
+
+        <section class="recurso-multimedia">
+            <h2>2. Vídeo de YouTube</h2>
+            <p>Ejemplo de vídeo insertado desde YouTube.</p>
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Vídeo sobre la historia de los videojuegos"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+            <p>
+                Sustituye <strong>VIDEO_ID</strong> por el identificador de un
+                vídeo que elijas en YouTube.
+            </p>
+        </section>
+
+        <section class="recurso-multimedia">
+            <h2>3. Audio local</h2>
+            <p>Reproductor de audio almacenado en el proyecto.</p>
+            <audio controls>
+                <source src="../media/musica.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este audio.
+            </audio>
+            <p class="aviso">
+                Añade un archivo de audio con licencia adecuada y llámalo
+                <strong>musica.mp3</strong>.
+            </p>
+        </section>
+
+        <section class="recurso-multimedia">
+            <h2>4. Música de Spotify</h2>
+            <p>Ejemplo de lista de reproducción insertada desde Spotify.</p>
+            <iframe
+                src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4JAvHpjipBk"
+                title="Lista de reproducción de Spotify"
+                width="100%"
+                height="352"
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            </iframe>
+        </section>
+
+        <section class="recurso-multimedia">
+            <h2>5. Mapa incrustado</h2>
+            <p>Mapa de ejemplo del centro de Toledo.</p>
+            <iframe
+                src="https://www.google.com/maps?q=Toledo,Espa%C3%B1a&output=embed"
+                title="Mapa de Toledo"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="recurso-multimedia">
+            <h2>6. Imagen SVG</h2>
+            <p>Imagen vectorial incluida en la carpeta de imágenes del proyecto.</p>
+            <img src="../img/portada-videojuegos.svg"
+                 alt="Ilustración vectorial de una consola de videojuegos"
+                 width="500">
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columna">
+            <h2>Archivo Pixel</h2>
+            <p>Un proyecto educativo sobre videojuegos.</p>
+        </div>
+        <div class="pie-columna">
+            <h3>Enlaces</h3>
+            <ul id="enlaces-pie">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="contenido.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="pie-columna">
+            <h3>Correo</h3>
+            <p><a href="mailto:tu-correo@ejemplo.com">Contactar</a></p>
+        </div>
+        <p class="copyright">&copy; 2026 Archivo Pixel.</p>
+    </footer>
+</body>
+</html>
